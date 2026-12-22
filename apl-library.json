@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkcloudauth",
+  "package": "aliyun-python-sdk-cloudauth",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkcloudauth للغة APL",
+  "description": "مكتبة aliyunsdkcloudauth للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkcloudauth.",
+  "entry": "aliyunsdkcloudauth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-cloudauth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkcloudauth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkcloudauth"
+}
