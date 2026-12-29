@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة aliyunsdkcloudauth للغة APL
 
 مكتبة aliyunsdkcloudauth للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aliyunsdkcloudauth`.
